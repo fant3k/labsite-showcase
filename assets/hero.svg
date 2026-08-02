@@ -7,8 +7,8 @@
   <path d="m96 96 5 4-5 4m8 1h5" fill="none" stroke="#09101d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="150" y="113" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">LabSite</text>
   <text x="72" y="222" fill="#75a7ff" font-family="ui-monospace,monospace" font-size="20" letter-spacing="1">APPSEC TRIAGE TRAINER</text>
-  <text x="72" y="296" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750">Докажи уязвимость.</text>
-  <text x="72" y="362" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750">Не угадывай.</text>
+  <text x="72" y="296" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750">Практика AppSec</text>
+  <text x="72" y="362" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750">на реальном коде</text>
   <text x="72" y="442" fill="#aab5c7" font-family="Inter,Arial,sans-serif" font-size="28">100+ практических заданий и испытаний</text>
   <text x="72" y="493" fill="#7f8b9f" font-family="ui-monospace,monospace" font-size="18">affected · reachable · impact · remediation</text>
   <rect x="718" y="82" width="410" height="470" rx="18" fill="#0d121b" stroke="#273244"/>
