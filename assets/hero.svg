@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">LabSite — AppSec triage trainer</title>
+  <desc id="desc">100+ практических заданий по безопасному ревью кода</desc>
+  <rect width="1200" height="630" fill="#080b11"/>
+  <rect x="72" y="70" width="58" height="58" rx="15" fill="#91b4ff"/>
+  <path d="M91 91h22v16H91z" fill="none" stroke="#09101d" stroke-width="4"/>
+  <path d="m96 96 5 4-5 4m8 1h5" fill="none" stroke="#09101d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="150" y="113" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700">LabSite</text>
+  <text x="72" y="222" fill="#75a7ff" font-family="ui-monospace,monospace" font-size="20" letter-spacing="1">APPSEC TRIAGE TRAINER</text>
+  <text x="72" y="296" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750">Докажи уязвимость.</text>
+  <text x="72" y="362" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="750">Не угадывай.</text>
+  <text x="72" y="442" fill="#aab5c7" font-family="Inter,Arial,sans-serif" font-size="28">100+ практических заданий и испытаний</text>
+  <text x="72" y="493" fill="#7f8b9f" font-family="ui-monospace,monospace" font-size="18">affected · reachable · impact · remediation</text>
+  <rect x="718" y="82" width="410" height="470" rx="18" fill="#0d121b" stroke="#273244"/>
+  <g font-family="ui-monospace,monospace" font-size="16" fill="#4e5c71">
+    <text x="756" y="130">1</text><text x="756" y="184">2</text><text x="756" y="238">3</text><text x="756" y="292">4</text><text x="756" y="346">5</text><text x="756" y="400">6</text><text x="756" y="454">7</text><text x="756" y="508">8</text>
+  </g>
+  <g stroke="#232d3b" stroke-width="13" stroke-linecap="round">
+    <path d="M803 125h178"/><path d="M803 179h246"/><path d="M803 233h132"/><path d="M803 287h210"/><path d="M803 395h190"/><path d="M803 449h142"/><path d="M803 503h228"/>
+  </g>
+  <rect x="719" y="317" width="408" height="55" fill="#1c2940"/>
+  <path d="M803 345h255" stroke="#75a7ff" stroke-width="13" stroke-linecap="round"/>
+</svg>
