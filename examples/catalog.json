@@ -1,0 +1,24 @@
+[
+  {
+    "id": "cart-total",
+    "title": "Check the total after removing an item",
+    "category": "State",
+    "difficulty": "Easy",
+    "language": "JavaScript",
+    "story": "A shop shows the cart total after each edit.",
+    "hint": "Trace the array passed to the function.",
+    "deepHint": "Consider an empty cart.",
+    "falseLeads": [],
+    "files": [
+      {
+        "fileName": "cart.js",
+        "language": "JavaScript",
+        "code": [
+          "function total(items) {",
+          "  return items.reduce((sum, item) => sum + item.price, 0);",
+          "}"
+        ]
+      }
+    ]
+  }
+]
