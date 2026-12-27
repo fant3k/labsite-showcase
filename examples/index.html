@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LabSite · cart.js</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f6f7fa; color: #16283a; font: 1rem/1.5 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: 5vh auto; padding: 1.25rem; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); margin: 0; }
+    p { margin: .5rem 0 1.5rem; }
+    label { display: flex; align-items: center; gap: .6rem; cursor: pointer; min-height: 2.75rem; }
+    input { width: 1.2rem; height: 1.2rem; accent-color: #2446bc; }
+    pre, output { display: block; padding: 1rem; border-radius: .5rem; overflow-wrap: anywhere; }
+    pre { background: #16283a; color: #f7fbff; white-space: pre-wrap; }
+    output { background: #d9f3e7; color: #075139; font-weight: 600; }
+    output.invalid { background: #ffe4df; color: #912114; }
+    output:empty, pre:empty { display: none; }
+    html[lang="ru"] [lang="en"], html[lang="en"] [lang="ru"] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>LabSite · <span lang="en">Catalog check</span><span lang="ru">Проверка каталога</span></h1>
+    <p lang="en">The catalog allows three fields for each file. Try adding a fourth to the shopping cart example.</p>
+    <p lang="ru">В каталоге у каждого файла разрешены три поля. Попробуйте добавить четвёртое в примере с корзиной.</p>
+    <label>
+      <input id="extra" type="checkbox" disabled>
+      <span lang="en">Add <code>"extra": true</code> to the file</span>
+      <span lang="ru">Добавить в файл поле <code>"extra": true</code></span>
+    </label>
+    <output id="result" for="extra" aria-live="polite"></output>
+    <pre id="preview"></pre>
+    <noscript>Enable JavaScript to run the example. Включите JavaScript для запуска примера.</noscript>
+  </main>
+  <script src="labsite-example.js"></script>
+  <script>
+    (() => {
+      if (navigator.language.startsWith("ru")) document.documentElement.lang = "ru";
+      if (!globalThis.LabSiteExample) {
+        document.getElementById("result").textContent = document.documentElement.lang === "ru"
+          ? "Положите labsite-example.js из папки examples рядом с index.html и откройте страницу снова."
+          : "Save labsite-example.js from examples next to index.html, then reopen this page.";
+        document.getElementById("result").className = "invalid";
+        return;
+      }
+      const { createCatalog, checkCatalog } = globalThis.LabSiteExample;
+      const extra = document.getElementById("extra");
+      const result = document.getElementById("result");
+      const preview = document.getElementById("preview");
+
+      function render() {
+        const catalog = createCatalog();
+        const file = catalog[0].files[0];
+        if (extra.checked) file.extra = true;
+        preview.textContent = JSON.stringify(file, null, 2);
+        try {
+          const { tasks, files } = checkCatalog(catalog);
+          result.textContent = `Catalog OK | tasks: ${tasks} | files: ${files}`;
+          result.className = "";
+        } catch (error) {
+          if (error.name !== "CatalogError") throw error;
+          result.textContent = error.message;
+          result.className = "invalid";
+        }
+      }
+
+      extra.addEventListener("change", render);
+      render();
+      extra.disabled = false;
+    })();
+  </script>
+</body>
+</html>
